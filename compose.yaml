@@ -1,0 +1,38 @@
+# Databases for development only. They listen on this machine only and hold invented data.
+name: mealplan-dev
+
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_PASSWORD: dev
+      POSTGRES_DB: mealplan
+    command: postgres -c shared_buffers=32MB -c max_connections=60 -c jit=off
+    ports: ["127.0.0.1:55433:5432"]
+    volumes: ["postgres:/var/lib/postgresql"]
+    mem_limit: 256m
+    healthcheck:
+      test: pg_isready -h 127.0.0.1 -U postgres
+      interval: 1s
+      retries: 60
+
+  # A stand-in for the client's mobile database: docker compose --profile practice up -d mysql
+  mysql:
+    profiles: [practice]
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: dev
+      MYSQL_DATABASE: mobile
+    command: >
+      --server-id=1 --log-bin=binlog --binlog-format=ROW --binlog-row-image=FULL
+      --binlog-row-metadata=FULL --performance-schema=OFF --innodb-buffer-pool-size=64M
+    ports: ["127.0.0.1:53306:3306"]
+    tmpfs: [/var/lib/mysql]
+    mem_limit: 512m
+    healthcheck:
+      test: mysqladmin ping -h 127.0.0.1 -pdev --silent
+      interval: 2s
+      retries: 60
+
+volumes:
+  postgres:
