@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rencana Masak</title>
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#isi">Langsung ke isi</a>
+    <header>
+      <p class="brand">Rencana Masak</p>
+      <nav aria-label="Halaman">
+        <a href="#buat">Buat rencana</a>
+        <a href="#kalender">Kalender</a>
+        <a href="#belanja">Belanja</a>
+      </nav>
+      <label class="user">Pengguna contoh <select id="user"></select></label>
+    </header>
+    <p id="notice" role="status"></p>
+    <main id="isi" tabindex="-1">
+      <div id="buat-view"></div>
+      <div id="kalender-view" hidden></div>
+      <div id="belanja-view" hidden></div>
+    </main>
+    <footer>
+      <p>Hasil tidak diperiksa untuk alergi atau kondisi kesehatan. Ini versi demonstrasi, tanpa proses masuk akun.</p>
+    </footer>
+    <noscript>Halaman ini membutuhkan JavaScript.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

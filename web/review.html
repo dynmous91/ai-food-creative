@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Periksa bahan – Rencana Masak</title>
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#isi">Langsung ke isi</a>
+    <header>
+      <p class="brand">Rencana Masak: pemeriksaan</p>
+      <label class="user">Nama pemeriksa <input id="reviewer" autocomplete="off" maxlength="60" /></label>
+    </header>
+    <p id="notice" role="status"></p>
+    <main id="isi" tabindex="-1">
+      <section aria-labelledby="queue-title">
+        <h1 id="queue-title">Bahan yang belum dikenali</h1>
+        <p class="muted">
+          Satu keputusan berlaku untuk semua resep dengan tulisan yang sama, mulai dari pembaruan katalog berikutnya.
+        </p>
+        <div id="queue"></div>
+      </section>
+      <section aria-labelledby="status-title">
+        <h2 id="status-title">Keadaan sistem</h2>
+        <div id="status"></div>
+      </section>
+    </main>
+    <script type="module" src="/src/review.ts"></script>
+  </body>
+</html>
