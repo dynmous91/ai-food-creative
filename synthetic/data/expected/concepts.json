@@ -1,0 +1,196 @@
+{
+  "ayam": {
+    "names": [
+      "ayam",
+      "daging ayam"
+    ],
+    "group": "poultry"
+  },
+  "bebek": {
+    "names": [
+      "bebek"
+    ],
+    "group": "poultry"
+  },
+  "sapi": {
+    "names": [
+      "daging sapi",
+      "sapi"
+    ],
+    "group": "meat"
+  },
+  "kambing": {
+    "names": [
+      "daging kambing"
+    ],
+    "group": "meat"
+  },
+  "salmon": {
+    "names": [
+      "salmon",
+      "ikan salmon"
+    ],
+    "group": "fish"
+  },
+  "tuna": {
+    "names": [
+      "tuna",
+      "ikan tuna"
+    ],
+    "group": "fish"
+  },
+  "nila": {
+    "names": [
+      "ikan nila",
+      "nila"
+    ],
+    "group": "fish"
+  },
+  "udang": {
+    "names": [
+      "udang"
+    ],
+    "group": "seafood"
+  },
+  "cumi": {
+    "names": [
+      "cumi",
+      "cumi-cumi"
+    ],
+    "group": "seafood"
+  },
+  "telur": {
+    "names": [
+      "telur",
+      "telur ayam"
+    ],
+    "group": "egg"
+  },
+  "tahu": {
+    "names": [
+      "tahu",
+      "tahu putih"
+    ],
+    "group": "soy"
+  },
+  "tempe": {
+    "names": [
+      "tempe"
+    ],
+    "group": "soy"
+  },
+  "jamur": {
+    "names": [
+      "jamur",
+      "jamur kancing"
+    ],
+    "group": "vegetable"
+  },
+  "terong": {
+    "names": [
+      "terong",
+      "terung"
+    ],
+    "group": "vegetable"
+  },
+  "kentang": {
+    "names": [
+      "kentang"
+    ],
+    "group": "vegetable"
+  },
+  "labu": {
+    "names": [
+      "labu kuning"
+    ],
+    "group": "vegetable"
+  },
+  "bawang_putih": {
+    "names": [
+      "bawang putih"
+    ],
+    "group": "seasoning"
+  },
+  "bawang_merah": {
+    "names": [
+      "bawang merah"
+    ],
+    "group": "seasoning"
+  },
+  "jahe": {
+    "names": [
+      "jahe"
+    ],
+    "group": "seasoning"
+  },
+  "serai": {
+    "names": [
+      "serai",
+      "sereh"
+    ],
+    "group": "seasoning"
+  },
+  "daun_jeruk": {
+    "names": [
+      "daun jeruk"
+    ],
+    "group": "seasoning"
+  },
+  "minyak": {
+    "names": [
+      "minyak goreng",
+      "minyak sayur"
+    ],
+    "group": "pantry"
+  },
+  "kecap": {
+    "names": [
+      "kecap manis"
+    ],
+    "group": "pantry"
+  },
+  "gula": {
+    "names": [
+      "gula pasir",
+      "gula"
+    ],
+    "group": "pantry"
+  },
+  "santan": {
+    "names": [
+      "santan"
+    ],
+    "group": "pantry"
+  },
+  "wortel": {
+    "names": [
+      "wortel"
+    ],
+    "group": "vegetable"
+  },
+  "buncis": {
+    "names": [
+      "buncis"
+    ],
+    "group": "vegetable"
+  },
+  "tomat": {
+    "names": [
+      "tomat"
+    ],
+    "group": "vegetable"
+  },
+  "daun_bawang": {
+    "names": [
+      "daun bawang"
+    ],
+    "group": "vegetable"
+  },
+  "cabai": {
+    "names": [
+      "cabai merah",
+      "cabe merah"
+    ],
+    "group": "seasoning"
+  }
+}
