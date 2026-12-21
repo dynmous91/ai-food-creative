@@ -1,0 +1,67 @@
+# The semantic catalog: ingredients, their approved names and their groups.
+# Every entry here is approved. "main" groups are offered as main ingredients,
+# and "aisle" is the heading used in a grocery list.
+# A name may belong to several groups: "daging" means beef or lamb.
+
+[groups]
+ayam = { aisle = "Daging dan unggas", main = true, names = ["ayam", "chicken", "unggas", "poultry"] }
+bebek = { aisle = "Daging dan unggas", main = true, names = ["bebek", "duck", "unggas", "poultry"] }
+"daging sapi" = { aisle = "Daging dan unggas", main = true, names = ["sapi", "daging sapi", "daging", "beef", "meat"] }
+kambing = { aisle = "Daging dan unggas", main = true, names = ["kambing", "daging kambing", "daging", "lamb", "goat", "meat"] }
+ikan = { aisle = "Ikan dan hasil laut", main = true, names = ["ikan", "fish"] }
+"hasil laut" = { aisle = "Ikan dan hasil laut", main = true, names = ["seafood", "hasil laut", "makanan laut"] }
+telur = { aisle = "Telur dan susu", main = true, names = ["telur", "egg", "eggs"] }
+"tahu dan tempe" = { aisle = "Tahu dan tempe", main = true, names = ["olahan kedelai", "soy"] }
+sayur = { aisle = "Sayur dan buah", main = true, names = ["sayur", "sayuran", "vegetable", "vegetables"] }
+"buah-buahan" = { aisle = "Sayur dan buah", main = false, names = ["buah-buahan", "fruit"] }
+"nasi dan mi" = { aisle = "Beras, mi, dan tepung", main = true, names = ["karbohidrat", "grain"] }
+"susu dan olahan" = { aisle = "Telur dan susu", main = false, names = ["susu dan olahan", "dairy"] }
+cabai = { aisle = "Bumbu dan rempah", main = false, spicy = true, names = ["cabai", "cabe", "chilli", "chili"] }
+bumbu = { aisle = "Bumbu dan rempah", main = false, names = ["bumbu", "rempah"] }
+"bahan dapur" = { aisle = "Bahan dapur", main = false, names = ["bahan dapur"] }
+
+# The first name is the one shown to users.
+[ingredients]
+ayam = [
+  ["ayam", "daging ayam"], ["dada ayam"], ["paha ayam"], ["sayap ayam"], ["ceker ayam"], ["ayam kampung"],
+]
+bebek = [["bebek", "daging bebek"]]
+"daging sapi" = [["daging sapi", "sapi"], ["daging sapi giling", "daging giling"], ["iga sapi"], ["buntut sapi"]]
+kambing = [["daging kambing", "kambing"]]
+ikan = [
+  ["ikan"], ["salmon", "ikan salmon"], ["tuna", "ikan tuna"], ["ikan nila", "nila"], ["ikan gurame", "gurame"],
+  ["ikan lele", "lele"], ["ikan kakap", "kakap"], ["ikan tongkol", "tongkol"], ["ikan tenggiri", "tenggiri"],
+  ["ikan patin", "patin"], ["ikan bandeng", "bandeng"], ["ikan teri", "teri"],
+]
+"hasil laut" = [["udang"], ["cumi", "cumi-cumi"], ["kerang"], ["kepiting"], ["bakso ikan"]]
+telur = [["telur", "telur ayam"], ["telur puyuh"], ["kuning telur"], ["putih telur"]]
+"tahu dan tempe" = [["tahu", "tahu putih"], ["tempe"], ["tahu sutra"]]
+sayur = [
+  ["jamur", "jamur kancing"], ["jamur tiram"], ["terong", "terung"], ["kentang"], ["labu kuning", "labu"],
+  ["wortel"], ["buncis"], ["tomat"], ["daun bawang"], ["bayam"], ["kangkung"], ["brokoli"], ["kol", "kubis"],
+  ["sawi hijau", "sawi"], ["tauge", "toge"], ["jagung manis"], ["jagung"], ["kacang panjang"], ["paprika merah"],
+  ["paprika hijau"], ["selada"], ["mentimun", "timun"], ["labu siam"], ["daun singkong"], ["seledri"],
+]
+"buah-buahan" = [["jeruk nipis"], ["lemon", "jeruk lemon"], ["nanas"], ["mangga"], ["pisang"], ["alpukat"], ["apel"]]
+"nasi dan mi" = [
+  ["beras"], ["nasi putih", "nasi"], ["mi telur", "mie telur"], ["bihun"], ["soun"], ["spageti", "spaghetti"],
+  ["makaroni"], ["roti tawar"], ["tepung terigu", "terigu"], ["tepung beras"],
+  ["tepung maizena", "maizena"], ["tepung tapioka", "tapioka"], ["oatmeal"],
+]
+"susu dan olahan" = [["susu cair", "susu"], ["keju cheddar"], ["keju"], ["mentega", "butter"], ["margarin"], ["krim kental"], ["yogurt"]]
+cabai = [
+  ["cabai", "cabe"], ["cabai merah", "cabe merah"], ["cabai rawit", "cabe rawit"], ["cabai hijau", "cabe hijau"],
+  ["cabai merah keriting", "cabe merah keriting"], ["cabai bubuk", "bubuk cabai"], ["saus sambal", "sambal botol"],
+]
+bumbu = [
+  ["bawang putih"], ["bawang merah"], ["bawang bombay", "bawang bombai"], ["jahe"], ["lengkuas", "laos"],
+  ["kunyit"], ["kencur"], ["kemiri"], ["serai", "sereh"], ["daun jeruk"], ["daun salam"], ["daun kemangi", "kemangi"],
+  ["ketumbar"], ["ketumbar bubuk"], ["jintan"], ["pala"], ["cengkih", "cengkeh"], ["kayu manis"], ["asam jawa"],
+  ["garam"], ["merica", "lada"], ["merica bubuk", "lada bubuk"], ["terasi"], ["kaldu ayam"], ["kaldu sapi"],
+  ["kaldu bubuk"], ["wijen"],
+]
+"bahan dapur" = [
+  ["minyak goreng", "minyak sayur"], ["minyak zaitun"], ["minyak wijen"], ["kecap manis"], ["kecap asin"],
+  ["kecap inggris"], ["saus tiram"], ["saus tomat"], ["gula pasir", "gula"], ["gula merah", "gula jawa"], ["madu"],
+  ["cuka"], ["santan"], ["santan kental"], ["kelapa parut"], ["air"],
+]

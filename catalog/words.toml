@@ -1,0 +1,60 @@
+# Words and measures used to read ingredient lines and requests. Changing a rule
+# here is recorded with the next catalog version.
+
+# Weight and volume convert inside their own group. Every other unit only adds up with itself.
+[units]
+g       = { names = ["g", "gr", "gram"], group = "weight", size = 1 }
+kg      = { names = ["kg", "kilogram", "kilo"], group = "weight", size = 1000 }
+ml      = { names = ["ml", "cc", "mililiter"], group = "volume", size = 1 }
+l       = { names = ["l", "liter", "ltr"], group = "volume", size = 1000 }
+sdm     = { names = ["sdm", "sendok makan"], group = "volume", size = 15, spoon = true }
+sdt     = { names = ["sdt", "sendok teh"], group = "volume", size = 5, spoon = true }
+buah    = { names = ["buah", "bh", "pcs"] }
+butir   = { names = ["butir", "btr"] }
+siung   = { names = ["siung"] }
+batang  = { names = ["batang", "btg"] }
+lembar  = { names = ["lembar", "lbr"] }
+ekor    = { names = ["ekor"] }
+papan   = { names = ["papan"] }
+bungkus = { names = ["bungkus", "bks", "sachet", "pak"] }
+cm      = { names = ["cm"] }
+ruas    = { names = ["ruas", "ruas jari"] }
+ikat    = { names = ["ikat"] }
+genggam = { names = ["genggam"] }
+potong  = { names = ["potong"] }
+gelas   = { names = ["gelas"] }
+cangkir = { names = ["cangkir", "cup"] }
+kaleng  = { names = ["kaleng"] }
+botol   = { names = ["botol"] }
+biji    = { names = ["biji"] }
+tangkai = { names = ["tangkai"] }
+
+[lines]
+to_taste = ["secukupnya", "sesuai selera", "secukup rasa", "to taste"]
+headings = ["bahan", "bumbu", "bumbu halus", "pelengkap", "taburan", "saus", "kuah", "isian", "topping", "garnish", "marinasi"]
+# Removed from the end of a name. They describe the work, not what to buy.
+preparations = [
+  "cincang halus", "cincang kasar", "cincang", "iris tipis", "iris serong", "iris", "potong dadu", "potong-potong",
+  "potong", "memarkan", "geprek", "haluskan", "parut", "kupas", "bersihkan", "belah empat", "belah dua", "rebus",
+  "goreng", "sangrai", "untuk menumis", "untuk menggoreng", "untuk taburan", "untuk pelengkap",
+]
+# Kept as a variant, because it can change what the shopper buys.
+variants = ["fillet", "tanpa tulang", "tanpa kulit", "segar", "beku", "matang", "besar", "kecil", "kering", "utuh", "asap", "rendah lemak", "tawar", "kemasan"]
+
+[categories]
+spicy = ["pedas"]
+
+# Curated nutrition labels in the source, under the names the interface uses.
+[nutrition]
+high-protein = ["tinggi protein", "high protein"]
+high-fiber   = ["tinggi serat", "high fiber", "high fibre"]
+low-fat      = ["rendah lemak", "low fat"]
+
+# Everyday words with one agreed meaning. Other wishes are ranked by meaning instead.
+[everyday]
+quick     = { names = ["cepat", "kilat", "praktis", "singkat", "quick", "fast"], max_minutes = 25 }
+not-spicy = { names = ["tidak pedas", "jangan pedas", "tanpa pedas", "tanpa cabai", "tanpa cabe", "nggak pedas", "gak pedas",
+  "kurang pedas", "tidak terlalu pedas", "jangan terlalu pedas", "not spicy", "no chilli", "less spicy"], not_spicy = true }
+high-protein = { names = ["tinggi protein", "banyak protein", "protein tinggi", "high protein"], nutrition = "high-protein" }
+high-fiber   = { names = ["tinggi serat", "banyak serat", "berserat", "high fiber", "high fibre"], nutrition = "high-fiber" }
+low-fat      = { names = ["rendah lemak", "kurang lemak", "sedikit lemak", "low fat"], nutrition = "low-fat" }
