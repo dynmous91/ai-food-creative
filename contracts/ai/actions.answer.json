@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One action. The Rust service checks it and carries it out",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "action",
+    "days",
+    "ingredients",
+    "categories",
+    "products",
+    "nutrition",
+    "maxMinutes",
+    "minMinutes",
+    "spicy",
+    "wish",
+    "day",
+    "place",
+    "toDay",
+    "servings",
+    "reason"
+  ],
+  "properties": {
+    "action": {
+      "enum": [
+        "make_plan",
+        "swap_meal",
+        "adjust_meal",
+        "remove_meal",
+        "move_meal",
+        "explain",
+        "save_plan",
+        "make_grocery_list",
+        "undo",
+        "ask",
+        "decline"
+      ]
+    },
+    "days": {
+      "enum": [
+        1,
+        3,
+        7,
+        null
+      ]
+    },
+    "ingredients": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 60
+      },
+      "description": "Main ingredients, in the user's own words"
+    },
+    "categories": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 60
+      },
+      "description": "Kinds of dish, in the user's own words"
+    },
+    "products": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 60
+      }
+    },
+    "nutrition": {
+      "enum": [
+        "high-protein",
+        "high-fiber",
+        "low-fat",
+        null
+      ]
+    },
+    "maxMinutes": {
+      "enum": [
+        15,
+        25,
+        45,
+        null
+      ]
+    },
+    "minMinutes": {
+      "enum": [
+        60,
+        null
+      ]
+    },
+    "spicy": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "false: no chilli"
+    },
+    "wish": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 200,
+      "description": "A mood or occasion that is not an exact criterion"
+    },
+    "day": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 7
+    },
+    "place": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 5,
+      "description": "Which meal of that day"
+    },
+    "toDay": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 7
+    },
+    "servings": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 100
+    },
+    "reason": {
+      "enum": [
+        "unclear",
+        "which_meal",
+        "not_about_meals",
+        "medical",
+        "not_allowed",
+        null
+      ]
+    }
+  }
+}

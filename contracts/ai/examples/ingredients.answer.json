@@ -1,0 +1,34 @@
+{
+  "valid": [
+    {
+      "type": "measured",
+      "candidate": "c3",
+      "amount": "1/2",
+      "unit": "sdt",
+      "preparation": "cincang halus"
+    },
+    {
+      "type": "tip",
+      "candidate": "none",
+      "amount": null,
+      "unit": null,
+      "preparation": null
+    }
+  ],
+  "invalid": [
+    {
+      "type": "measured",
+      "candidate": "ayam",
+      "amount": null,
+      "unit": null,
+      "preparation": null
+    },
+    {
+      "type": "guess",
+      "candidate": "c1",
+      "amount": null,
+      "unit": null,
+      "preparation": null
+    }
+  ]
+}

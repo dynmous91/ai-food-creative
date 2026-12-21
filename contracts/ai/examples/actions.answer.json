@@ -1,0 +1,150 @@
+{
+  "valid": [
+    {
+      "action": "make_plan",
+      "days": 3,
+      "ingredients": [
+        "ayam"
+      ],
+      "categories": [],
+      "products": [],
+      "nutrition": null,
+      "maxMinutes": 45,
+      "minMinutes": null,
+      "spicy": null,
+      "wish": null,
+      "day": null,
+      "place": null,
+      "toDay": null,
+      "servings": null,
+      "reason": null
+    },
+    {
+      "action": "swap_meal",
+      "days": null,
+      "ingredients": [
+        "ikan"
+      ],
+      "categories": [],
+      "products": [],
+      "nutrition": null,
+      "maxMinutes": null,
+      "minMinutes": null,
+      "spicy": null,
+      "wish": null,
+      "day": 2,
+      "place": null,
+      "toDay": null,
+      "servings": null,
+      "reason": null
+    },
+    {
+      "action": "adjust_meal",
+      "days": null,
+      "ingredients": [],
+      "categories": [],
+      "products": [],
+      "nutrition": null,
+      "maxMinutes": null,
+      "minMinutes": null,
+      "spicy": false,
+      "wish": null,
+      "day": null,
+      "place": null,
+      "toDay": null,
+      "servings": null,
+      "reason": null
+    },
+    {
+      "action": "decline",
+      "days": null,
+      "ingredients": [],
+      "categories": [],
+      "products": [],
+      "nutrition": null,
+      "maxMinutes": null,
+      "minMinutes": null,
+      "spicy": null,
+      "wish": null,
+      "day": null,
+      "place": null,
+      "toDay": null,
+      "servings": null,
+      "reason": "medical"
+    }
+  ],
+  "invalid": [
+    {
+      "action": "delete_everything",
+      "days": null,
+      "ingredients": [],
+      "categories": [],
+      "products": [],
+      "nutrition": null,
+      "maxMinutes": null,
+      "minMinutes": null,
+      "spicy": null,
+      "wish": null,
+      "day": null,
+      "place": null,
+      "toDay": null,
+      "servings": null,
+      "reason": null
+    },
+    {
+      "action": "make_plan",
+      "days": null,
+      "ingredients": [],
+      "categories": [],
+      "products": [],
+      "nutrition": null,
+      "maxMinutes": 17,
+      "minMinutes": null,
+      "spicy": null,
+      "wish": null,
+      "day": null,
+      "place": null,
+      "toDay": null,
+      "servings": null,
+      "reason": null
+    },
+    {
+      "action": "make_plan",
+      "days": null,
+      "ingredients": [],
+      "categories": [],
+      "products": [],
+      "nutrition": null,
+      "maxMinutes": null,
+      "minMinutes": null,
+      "spicy": null,
+      "wish": null,
+      "day": null,
+      "place": null,
+      "toDay": null,
+      "servings": null,
+      "reason": null,
+      "sql": "DROP TABLE recipe"
+    },
+    {
+      "action": "undo"
+    },
+    {
+      "action": "make_plan",
+      "days": null,
+      "ingredients": [],
+      "categories": [],
+      "products": [],
+      "nutrition": null,
+      "maxMinutes": null,
+      "minMinutes": null,
+      "spicy": null,
+      "wish": null,
+      "day": 0,
+      "place": null,
+      "toDay": null,
+      "servings": null,
+      "reason": null
+    }
+  ]
+}

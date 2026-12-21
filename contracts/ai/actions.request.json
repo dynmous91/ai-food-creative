@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "What the AI service receives to understand one message",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "message",
+    "plan",
+    "criteria",
+    "lastChanged",
+    "recentMessages"
+  ],
+  "properties": {
+    "message": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "plan": {
+      "type": "array",
+      "maxItems": 7,
+      "description": "The recipe names of each day, in order",
+      "items": {
+        "type": "array",
+        "maxItems": 5,
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "criteria": {
+      "type": "object",
+      "description": "The criteria in force"
+    },
+    "lastChanged": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "day",
+            "place"
+          ],
+          "properties": {
+            "day": {
+              "type": "integer"
+            },
+            "place": {
+              "type": "integer"
+            }
+          }
+        }
+      ]
+    },
+    "recentMessages": {
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "role",
+          "text"
+        ],
+        "properties": {
+          "role": {
+            "enum": [
+              "user",
+              "assistant"
+            ]
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

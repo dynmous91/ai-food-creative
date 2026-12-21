@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One suggestion for a person to review",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "candidate",
+    "amount",
+    "unit",
+    "preparation"
+  ],
+  "properties": {
+    "type": {
+      "enum": [
+        "measured",
+        "unspecified",
+        "alternative",
+        "heading",
+        "tip"
+      ]
+    },
+    "candidate": {
+      "type": "string",
+      "pattern": "^(c[0-9]+|none)$"
+    },
+    "amount": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 20
+    },
+    "unit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 20
+    },
+    "preparation": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 100
+    }
+  }
+}

@@ -1,0 +1,9 @@
+file = "recipes_products.csv"
+delimiter = ";"
+escape = "doubled-quote"
+
+[columns]
+name       = "name"
+active     = "is_active"
+deleted_at = "deleted_at"
+recipe_id  = "recipe_id"

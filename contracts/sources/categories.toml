@@ -1,0 +1,9 @@
+file = "categories.csv"
+delimiter = ";"
+escape = "doubled-quote"
+
+# One row per link. The export has two columns called "slug": #2 is the recipe's.
+[columns]
+name        = "category_name"
+deleted_at  = "deleted_at"
+recipe_slug = "slug#2"

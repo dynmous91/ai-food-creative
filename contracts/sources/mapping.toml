@@ -1,0 +1,9 @@
+# The client's recipe-to-ingredient mapping. Optional: without it, more lines wait for review.
+file = "ingredient_mapping.csv"
+delimiter = ";"
+escape = "doubled-quote"
+optional = true
+
+[columns]
+recipe_id  = "recipe_id"
+ingredient = "ingredient"
