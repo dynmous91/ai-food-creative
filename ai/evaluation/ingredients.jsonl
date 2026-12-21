@@ -1,0 +1,24 @@
+{"line": "200 g ayam negeri, potong", "expect": "ayam", "candidates": ["ayam", "bayam", "ayam kampung", "dada ayam"]}
+{"line": "3 siung baput, geprek", "expect": "bawang putih", "candidates": ["bawang merah", "bawang putih", "bawang bombay"]}
+{"line": "1/2 kg daging has dalam sapi", "expect": "daging sapi", "candidates": ["daging sapi", "daging kambing", "iga sapi"]}
+{"line": "2 sdm kecap asin", "expect": "none", "candidates": ["kecap manis", "kecap ikan", "garam"]}
+{"line": "1 sdt merica bubuk", "expect": "lada", "candidates": ["lada", "garam", "ketumbar"]}
+{"line": "5 lembar daun jeruk purut", "expect": "daun jeruk", "candidates": ["daun salam", "daun jeruk", "jeruk nipis"]}
+{"line": "1 ruas laos, memarkan", "expect": "lengkuas", "candidates": ["jahe", "kunyit", "lengkuas"]}
+{"line": "100 ml susu kedelai", "expect": "none", "candidates": ["susu", "santan", "tahu"]}
+{"line": "1 buah lombok merah besar", "expect": "cabai merah", "candidates": ["cabai rawit", "cabai merah", "tomat"]}
+{"line": "secukupnya minyak untuk menggoreng", "expect": "minyak goreng", "candidates": ["minyak goreng", "minyak wijen", "margarin"]}
+{"line": "2 btg serai, ambil bagian putihnya", "expect": "serai", "candidates": ["serai", "seledri", "daun bawang"]}
+{"line": "250 gr udang kupas", "expect": "udang", "candidates": ["udang", "terasi udang", "cumi"]}
+{"line": "1 bungkus terasi bakar", "expect": "terasi", "candidates": ["terasi", "udang", "petis"]}
+{"line": "4 butir telor", "expect": "telur", "candidates": ["telur", "telur puyuh", "terong"]}
+{"line": "1 sdm tepung tapioka", "expect": "none", "candidates": ["tepung terigu", "maizena", "tepung beras"]}
+{"line": "2 buah kentang ukuran sedang", "expect": "kentang", "candidates": ["kentang", "ketan", "kacang"]}
+{"line": "Haluskan:", "expect": "heading", "candidates": ["garam", "gula"]}
+{"line": "Bahan pelengkap", "expect": "heading", "candidates": ["kerupuk", "sambal"]}
+{"line": "Sajikan selagi hangat dengan nasi", "expect": "tip", "candidates": ["nasi", "beras"]}
+{"line": "Rendam udang 10 menit agar tidak amis", "expect": "tip", "candidates": ["udang", "jeruk nipis"]}
+{"line": "300 g tahu putih atau tempe", "expect": "alternative", "candidates": ["tahu", "tempe"]}
+{"line": "1 ikat kangkung", "expect": "kangkung", "candidates": ["kangkung", "bayam", "kacang panjang"]}
+{"line": "1 sdt gula jawa sisir", "expect": "gula merah", "candidates": ["gula pasir", "gula merah", "garam"]}
+{"line": "50 g keju parut", "expect": "keju", "candidates": ["keju", "kelapa parut", "mentega"]}

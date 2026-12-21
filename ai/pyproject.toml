@@ -1,0 +1,16 @@
+[project]
+name = "mealplan-ai"
+version = "0.1.0"
+description = "Turns a message, a recipe list or an ingredient line into one checked answer from a local model"
+requires-python = ">=3.13,<3.14"
+dependencies = ["fastapi", "httpx", "jsonschema", "langchain-openai", "langgraph", "uvicorn"]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

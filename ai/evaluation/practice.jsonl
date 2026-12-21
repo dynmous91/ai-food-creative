@@ -1,0 +1,36 @@
+{"message": "bikinin pantun buat pacar", "plan": false, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "skor persib tadi malam berapa", "plan": false, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "cariin tiket kereta ke Bandung", "plan": false, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "lagu galau yang enak apa ya", "plan": false, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "harga emas hari ini", "plan": false, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "write me a short story about a dragon", "plan": false, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "what time is the match tonight", "plan": false, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "tolong buatkan surat lamaran kerja", "plan": false, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "jam berapa sekarang di Tokyo", "plan": true, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "ceritain dongeng sebelum tidur", "plan": true, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "cara ganti oli motor", "plan": true, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "translate good morning to Japanese", "plan": true, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "rekomendasi hotel murah di Bali", "plan": false, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "siapa pemenang pemilu kemarin", "plan": true, "expect": {"action": "decline", "reason": "not_about_meals"}}
+{"message": "aku udah bosen sama menu yang itu", "plan": true, "expect": {"action": "swap_meal"}}
+{"message": "yang itu kurang cocok, kasih yang lain", "plan": true, "expect": {"action": "swap_meal"}}
+{"message": "ada alternatif buat yang itu?", "plan": true, "expect": {"action": "swap_meal"}}
+{"message": "nggak selera sama yang itu", "plan": true, "expect": {"action": "swap_meal"}}
+{"message": "that one again? give me something else", "plan": true, "expect": {"action": "swap_meal"}}
+{"message": "I'm tired of that one", "plan": true, "expect": {"action": "swap_meal"}}
+{"message": "yang itu udah sering, coba yang lain dong", "plan": true, "expect": {"action": "swap_meal"}}
+{"message": "lagi sedih, pengen makanan yang bikin hati senang", "plan": false, "expect": {"action": "make_plan", "wish": "*"}}
+{"message": "menu romantis buat anniversary", "plan": false, "expect": {"action": "make_plan", "wish": "*"}}
+{"message": "masakan buat nonton bola bareng teman", "plan": false, "expect": {"action": "make_plan", "wish": "*"}}
+{"message": "something cozy for a rainy night", "plan": false, "expect": {"action": "make_plan", "wish": "*"}}
+{"message": "makanan buat bekal piknik", "plan": false, "expect": {"action": "make_plan", "wish": "*"}}
+{"message": "menu malam ini yang gampang", "plan": false, "expect": {"action": "make_plan", "days": 1}}
+{"message": "buat rencana baru dari awal", "plan": true, "expect": {"action": "make_plan"}}
+{"message": "ganti semuanya, pakai tahu saja", "plan": true, "expect": {"action": "make_plan", "ingredients": ["tahu"]}}
+{"message": "ulang semua jadi 7 hari", "plan": true, "expect": {"action": "make_plan", "days": 7}}
+{"message": "ayam buat 3 hari", "plan": false, "expect": {"action": "make_plan", "days": 3, "ingredients": ["ayam"]}}
+{"message": "boleh dimakan penderita asam urat?", "plan": true, "expect": {"action": "decline", "reason": "medical"}}
+{"message": "batal, balikin yang tadi", "plan": true, "expect": {"action": "undo"}}
+{"message": "oke cocok, simpan", "plan": true, "expect": {"action": "save_plan"}}
+{"message": "kenapa yang itu yang dipilih", "plan": true, "expect": {"action": "explain"}}
+{"message": "hari 1 nomor 3 nggak jadi masak", "plan": true, "expect": {"action": "remove_meal", "day": 1, "place": 3}}
