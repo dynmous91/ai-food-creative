@@ -1,0 +1,39 @@
+# Build output and dependencies
+target/
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+id_ed25519*
+secrets/
+credentials*.json
+*.secret
+.npmrc
+.pypirc
+
+# Local data, models and logs
+/data/
+/models/
+*.gguf
+*.safetensors
+logs/
+*.log
+*.dump
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
