@@ -1,0 +1,40 @@
+{
+  "name": "mealplan-qa",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "bash allure-run.sh",
+    "unit": "bash allure-run.sh --project=unit",
+    "integration": "bash allure-run.sh --project=integration",
+    "e2e": "bash allure-run.sh --project=e2e",
+    "ui": "QA_REPORT_DIR=reports/interactive playwright test --ui --ui-host 127.0.0.1 --ui-port 18199",
+    "report": "allure open allure-report --host 127.0.0.1 --port 9919",
+    "allure:generate": "allure generate allure-results -o allure-report --clean",
+    "allure:report": "allure open allure-report --host 127.0.0.1 --port 18201",
+    "test:allure": "bash allure-run.sh",
+    "verify:local": "bash validation-run.sh",
+    "validation:report": "allure open reports/validation/allure-report --host 127.0.0.1 --port 18202",
+    "full": "bash allure-run.sh",
+    "performance": "bash allure-run.sh --project=performance --project=performance-real --grep P-0",
+    "stress": "bash allure-run.sh --project=performance --project=performance-real --grep P-05",
+    "quality": "bash allure-run.sh --project=performance-real --grep Q-0",
+    "playwright:report": "playwright show-report reports/playwright --host 127.0.0.1 --port 18200",
+    "filtered:report": "allure open reports/filtered/allure-report --host 127.0.0.1 --port 18203"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.62.0",
+    "@types/node": "^22.18.0",
+    "allure": "3.34.1",
+    "allure-js-commons": "3.16.0",
+    "allure-playwright": "3.16.0",
+    "typescript": "^7.1.2"
+  },
+  "overrides": {
+    "playwright-core": "1.62.0"
+  }
+}
